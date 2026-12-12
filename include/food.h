@@ -8,12 +8,12 @@
 
 #include "common.h"
 
-void       initFridge(Fridge *f);                                 /* capacity 4로 동적 배열 생성 */
-void       freeFridge(Fridge *f);                                 /* 메모리 해제, items = NULL, count = 0 */
-ResultCode addFood(Fridge *f, const Food *item);                  /* F1 */
-ResultCode updateFood(Fridge *f, int idx, const Food *item);      /* F5 */
-ResultCode removeFood(Fridge *f, int idx);                        /* F5 */
-ResultCode useFood(Fridge *f, int idx, int amount);               /* F5: 수량 차감 */
-int        findFood(const Fridge *f, const char *name);           /* 이름으로 검색, 없으면 -1 */
+void       initFridge(Fridge* f);                                 /* capacity 4로 동적 배열 생성 */
+void       freeFridge(Fridge* f);                                 /* 메모리 해제, items = NULL, count = 0 */
+ResultCode addFood(Fridge* f, const Food* item);                  /* F1 */
+ResultCode updateFood(Fridge* f, int idx, const Food* item);      /* F5 */
+ResultCode removeFood(Fridge* f, int idx);                        /* F5 */
+ResultCode useFood(Fridge* f, int idx, int amount);               /* F5: 수량 차감 */
+int        findFood(const Fridge* f, const char* name);           /* 이름으로 검색, 없으면 -1 */
 
 #endif
