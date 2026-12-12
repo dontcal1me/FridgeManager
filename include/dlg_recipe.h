@@ -7,7 +7,7 @@
 
 #include "gui_common.h"
 
-/* 레시피를 추가했으면 1. addedName에 추가한 요리 이름이 들어간다 (필요 없으면 NULL) */
-int recipeDialog(HWND owner, wchar_t *addedName, int nameLen);
+ /* 레시피를 추가했으면 1. addedName에 추가한 요리 이름이 들어간다 (필요 없으면 NULL) */
+int recipeDialog(HWND owner, wchar_t* addedName, int nameLen);
 
 #endif
